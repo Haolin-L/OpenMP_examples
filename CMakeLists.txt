@@ -14,6 +14,7 @@ add_subdirectory(reduction)
 add_subdirectory(execution_synchronization)
 add_subdirectory(task_constructs)
 add_subdirectory(thread_cancellation)
+add_subdirectory(critical_constructs)
 
 if(OpenMP_CXX_FOUND)
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${OpenMP_CXX_FLAGS}")

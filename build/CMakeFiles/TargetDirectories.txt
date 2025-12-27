@@ -24,3 +24,6 @@
 /home/lhl/openmp-examples/build/thread_cancellation/CMakeFiles/rebuild_cache.dir
 /home/lhl/openmp-examples/build/thread_cancellation/CMakeFiles/edit_cache.dir
 /home/lhl/openmp-examples/build/thread_cancellation/CMakeFiles/thread_cancellation.dir
+/home/lhl/openmp-examples/build/critical_constructs/CMakeFiles/rebuild_cache.dir
+/home/lhl/openmp-examples/build/critical_constructs/CMakeFiles/edit_cache.dir
+/home/lhl/openmp-examples/build/critical_constructs/CMakeFiles/critical_constructs.dir

@@ -11,6 +11,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "CMakeFiles/3.16.3/CMakeCCompiler.cmake"
   "CMakeFiles/3.16.3/CMakeCXXCompiler.cmake"
   "CMakeFiles/3.16.3/CMakeSystem.cmake"
+  "../critical_constructs/CMakeLists.txt"
   "../execution_synchronization/CMakeLists.txt"
   "../loop_constructs/CMakeLists.txt"
   "../parallel_constructs/CMakeLists.txt"
@@ -61,6 +62,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "execution_synchronization/CMakeFiles/CMakeDirectoryInformation.cmake"
   "task_constructs/CMakeFiles/CMakeDirectoryInformation.cmake"
   "thread_cancellation/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "critical_constructs/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
 # Dependency information for all targets:
@@ -73,4 +75,5 @@ set(CMAKE_DEPEND_INFO_FILES
   "execution_synchronization/CMakeFiles/execution_synchronization.dir/DependInfo.cmake"
   "task_constructs/CMakeFiles/task_constructs.dir/DependInfo.cmake"
   "thread_cancellation/CMakeFiles/thread_cancellation.dir/DependInfo.cmake"
+  "critical_constructs/CMakeFiles/critical_constructs.dir/DependInfo.cmake"
   )

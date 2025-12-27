@@ -214,6 +214,19 @@ thread_cancellation/fast:
 	$(MAKE) -f thread_cancellation/CMakeFiles/thread_cancellation.dir/build.make thread_cancellation/CMakeFiles/thread_cancellation.dir/build
 .PHONY : thread_cancellation/fast
 
+#=============================================================================
+# Target rules for targets named critical_constructs
+
+# Build rule for target.
+critical_constructs: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 critical_constructs
+.PHONY : critical_constructs
+
+# fast build rule for target.
+critical_constructs/fast:
+	$(MAKE) -f critical_constructs/CMakeFiles/critical_constructs.dir/build.make critical_constructs/CMakeFiles/critical_constructs.dir/build
+.PHONY : critical_constructs/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -230,6 +243,7 @@ help:
 	@echo "... execution_synchronization"
 	@echo "... task_constructs"
 	@echo "... thread_cancellation"
+	@echo "... critical_constructs"
 .PHONY : help
 
 

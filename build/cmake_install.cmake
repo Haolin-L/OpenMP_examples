@@ -47,6 +47,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/lhl/openmp-examples/build/execution_synchronization/cmake_install.cmake")
   include("/home/lhl/openmp-examples/build/task_constructs/cmake_install.cmake")
   include("/home/lhl/openmp-examples/build/thread_cancellation/cmake_install.cmake")
+  include("/home/lhl/openmp-examples/build/critical_constructs/cmake_install.cmake")
 
 endif()
 

@@ -61,6 +61,7 @@ all: reduction/all
 all: execution_synchronization/all
 all: task_constructs/all
 all: thread_cancellation/all
+all: critical_constructs/all
 
 .PHONY : all
 
@@ -73,6 +74,7 @@ preinstall: reduction/preinstall
 preinstall: execution_synchronization/preinstall
 preinstall: task_constructs/preinstall
 preinstall: thread_cancellation/preinstall
+preinstall: critical_constructs/preinstall
 
 .PHONY : preinstall
 
@@ -85,8 +87,27 @@ clean: reduction/clean
 clean: execution_synchronization/clean
 clean: task_constructs/clean
 clean: thread_cancellation/clean
+clean: critical_constructs/clean
 
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory critical_constructs
+
+# Recursive "all" directory target.
+critical_constructs/all: critical_constructs/CMakeFiles/critical_constructs.dir/all
+
+.PHONY : critical_constructs/all
+
+# Recursive "preinstall" directory target.
+critical_constructs/preinstall:
+
+.PHONY : critical_constructs/preinstall
+
+# Recursive "clean" directory target.
+critical_constructs/clean: critical_constructs/CMakeFiles/critical_constructs.dir/clean
+
+.PHONY : critical_constructs/clean
 
 #=============================================================================
 # Directory level rules for directory execution_synchronization
@@ -239,7 +260,7 @@ thread_safety/clean: thread_safety/CMakeFiles/thread_safety.dir/clean
 parallel_constructs/CMakeFiles/parallel_constructs_demo.dir/all:
 	$(MAKE) -f parallel_constructs/CMakeFiles/parallel_constructs_demo.dir/build.make parallel_constructs/CMakeFiles/parallel_constructs_demo.dir/depend
 	$(MAKE) -f parallel_constructs/CMakeFiles/parallel_constructs_demo.dir/build.make parallel_constructs/CMakeFiles/parallel_constructs_demo.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=5,6 "Built target parallel_constructs_demo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=7,8 "Built target parallel_constructs_demo"
 .PHONY : parallel_constructs/CMakeFiles/parallel_constructs_demo.dir/all
 
 # Build rule for subdir invocation for target.
@@ -266,7 +287,7 @@ parallel_constructs/CMakeFiles/parallel_constructs_demo.dir/clean:
 loop_constructs/CMakeFiles/loop_constructs_demo.dir/all:
 	$(MAKE) -f loop_constructs/CMakeFiles/loop_constructs_demo.dir/build.make loop_constructs/CMakeFiles/loop_constructs_demo.dir/depend
 	$(MAKE) -f loop_constructs/CMakeFiles/loop_constructs_demo.dir/build.make loop_constructs/CMakeFiles/loop_constructs_demo.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=3,4 "Built target loop_constructs_demo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=5,6 "Built target loop_constructs_demo"
 .PHONY : loop_constructs/CMakeFiles/loop_constructs_demo.dir/all
 
 # Build rule for subdir invocation for target.
@@ -293,7 +314,7 @@ loop_constructs/CMakeFiles/loop_constructs_demo.dir/clean:
 thread_safety/CMakeFiles/thread_safety.dir/all:
 	$(MAKE) -f thread_safety/CMakeFiles/thread_safety.dir/build.make thread_safety/CMakeFiles/thread_safety.dir/depend
 	$(MAKE) -f thread_safety/CMakeFiles/thread_safety.dir/build.make thread_safety/CMakeFiles/thread_safety.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=15,16 "Built target thread_safety"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=17,18 "Built target thread_safety"
 .PHONY : thread_safety/CMakeFiles/thread_safety.dir/all
 
 # Build rule for subdir invocation for target.
@@ -320,7 +341,7 @@ thread_safety/CMakeFiles/thread_safety.dir/clean:
 private_firstprivate_shared_clauses/CMakeFiles/private_firstprivate_shared_clauses.dir/all:
 	$(MAKE) -f private_firstprivate_shared_clauses/CMakeFiles/private_firstprivate_shared_clauses.dir/build.make private_firstprivate_shared_clauses/CMakeFiles/private_firstprivate_shared_clauses.dir/depend
 	$(MAKE) -f private_firstprivate_shared_clauses/CMakeFiles/private_firstprivate_shared_clauses.dir/build.make private_firstprivate_shared_clauses/CMakeFiles/private_firstprivate_shared_clauses.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=7,8 "Built target private_firstprivate_shared_clauses"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=9,10 "Built target private_firstprivate_shared_clauses"
 .PHONY : private_firstprivate_shared_clauses/CMakeFiles/private_firstprivate_shared_clauses.dir/all
 
 # Build rule for subdir invocation for target.
@@ -347,7 +368,7 @@ private_firstprivate_shared_clauses/CMakeFiles/private_firstprivate_shared_claus
 reduction/CMakeFiles/reduction.dir/all:
 	$(MAKE) -f reduction/CMakeFiles/reduction.dir/build.make reduction/CMakeFiles/reduction.dir/depend
 	$(MAKE) -f reduction/CMakeFiles/reduction.dir/build.make reduction/CMakeFiles/reduction.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=9,10 "Built target reduction"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=11,12 "Built target reduction"
 .PHONY : reduction/CMakeFiles/reduction.dir/all
 
 # Build rule for subdir invocation for target.
@@ -374,7 +395,7 @@ reduction/CMakeFiles/reduction.dir/clean:
 execution_synchronization/CMakeFiles/execution_synchronization.dir/all:
 	$(MAKE) -f execution_synchronization/CMakeFiles/execution_synchronization.dir/build.make execution_synchronization/CMakeFiles/execution_synchronization.dir/depend
 	$(MAKE) -f execution_synchronization/CMakeFiles/execution_synchronization.dir/build.make execution_synchronization/CMakeFiles/execution_synchronization.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=1,2 "Built target execution_synchronization"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=3,4 "Built target execution_synchronization"
 .PHONY : execution_synchronization/CMakeFiles/execution_synchronization.dir/all
 
 # Build rule for subdir invocation for target.
@@ -401,7 +422,7 @@ execution_synchronization/CMakeFiles/execution_synchronization.dir/clean:
 task_constructs/CMakeFiles/task_constructs.dir/all:
 	$(MAKE) -f task_constructs/CMakeFiles/task_constructs.dir/build.make task_constructs/CMakeFiles/task_constructs.dir/depend
 	$(MAKE) -f task_constructs/CMakeFiles/task_constructs.dir/build.make task_constructs/CMakeFiles/task_constructs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=11,12 "Built target task_constructs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=13,14 "Built target task_constructs"
 .PHONY : task_constructs/CMakeFiles/task_constructs.dir/all
 
 # Build rule for subdir invocation for target.
@@ -428,7 +449,7 @@ task_constructs/CMakeFiles/task_constructs.dir/clean:
 thread_cancellation/CMakeFiles/thread_cancellation.dir/all:
 	$(MAKE) -f thread_cancellation/CMakeFiles/thread_cancellation.dir/build.make thread_cancellation/CMakeFiles/thread_cancellation.dir/depend
 	$(MAKE) -f thread_cancellation/CMakeFiles/thread_cancellation.dir/build.make thread_cancellation/CMakeFiles/thread_cancellation.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=13,14 "Built target thread_cancellation"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=15,16 "Built target thread_cancellation"
 .PHONY : thread_cancellation/CMakeFiles/thread_cancellation.dir/all
 
 # Build rule for subdir invocation for target.
@@ -447,6 +468,33 @@ thread_cancellation: thread_cancellation/CMakeFiles/thread_cancellation.dir/rule
 thread_cancellation/CMakeFiles/thread_cancellation.dir/clean:
 	$(MAKE) -f thread_cancellation/CMakeFiles/thread_cancellation.dir/build.make thread_cancellation/CMakeFiles/thread_cancellation.dir/clean
 .PHONY : thread_cancellation/CMakeFiles/thread_cancellation.dir/clean
+
+#=============================================================================
+# Target rules for target critical_constructs/CMakeFiles/critical_constructs.dir
+
+# All Build rule for target.
+critical_constructs/CMakeFiles/critical_constructs.dir/all:
+	$(MAKE) -f critical_constructs/CMakeFiles/critical_constructs.dir/build.make critical_constructs/CMakeFiles/critical_constructs.dir/depend
+	$(MAKE) -f critical_constructs/CMakeFiles/critical_constructs.dir/build.make critical_constructs/CMakeFiles/critical_constructs.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/lhl/openmp-examples/build/CMakeFiles --progress-num=1,2 "Built target critical_constructs"
+.PHONY : critical_constructs/CMakeFiles/critical_constructs.dir/all
+
+# Build rule for subdir invocation for target.
+critical_constructs/CMakeFiles/critical_constructs.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/lhl/openmp-examples/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 critical_constructs/CMakeFiles/critical_constructs.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/lhl/openmp-examples/build/CMakeFiles 0
+.PHONY : critical_constructs/CMakeFiles/critical_constructs.dir/rule
+
+# Convenience name for target.
+critical_constructs: critical_constructs/CMakeFiles/critical_constructs.dir/rule
+
+.PHONY : critical_constructs
+
+# clean rule for target.
+critical_constructs/CMakeFiles/critical_constructs.dir/clean:
+	$(MAKE) -f critical_constructs/CMakeFiles/critical_constructs.dir/build.make critical_constructs/CMakeFiles/critical_constructs.dir/clean
+.PHONY : critical_constructs/CMakeFiles/critical_constructs.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
